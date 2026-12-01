@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T18:27:51+00:00",
+  "generatedAt": "2026-12-01T18:47:59+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 479,
+  "totalRows": 481,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1851,6 +1851,26 @@
       "phase": "Hand",
       "startDate": "2026-12-09",
       "endDate": "2026-12-11",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0615-26",
+      "client": "Hawkeye",
+      "city": "Mashpee",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0616-26",
+      "client": "Ej Power",
+      "city": "Westford",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
       "status": "Scheduled"
     },
     {
