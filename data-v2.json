@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T15:02:34+00:00",
+  "generatedAt": "2026-12-02T15:17:41+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 481,
+  "totalRows": 482,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1709,8 +1709,8 @@
       "city": "Plymouth",
       "crew": "Hand",
       "phase": "Hand",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
       "status": "Scheduled"
     },
     {
@@ -1759,8 +1759,8 @@
       "city": "dennisport",
       "crew": "Hand",
       "phase": "Hand",
-      "startDate": "2026-12-07",
-      "endDate": "2026-12-07",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
       "status": "Scheduled"
     },
     {
@@ -1860,7 +1860,17 @@
       "crew": "Hand",
       "phase": "Hand",
       "startDate": "2026-12-16",
-      "endDate": "2026-12-17",
+      "endDate": "2026-12-16",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0615-26",
+      "client": "Hawkeye",
+      "city": "Mashpee",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
       "status": "Scheduled"
     },
     {
@@ -1869,8 +1879,8 @@
       "city": "Westford",
       "crew": "Hand",
       "phase": "Hand",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-18",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04",
       "status": "Scheduled"
     },
     {
