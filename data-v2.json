@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:37:53+00:00",
+  "generatedAt": "2026-12-02T15:47:58+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
   "totalRows": 482,
   "events": [
@@ -1831,7 +1831,7 @@
       "phase": "Hand",
       "startDate": "2026-12-02",
       "endDate": "2026-12-02",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "FJ-0612-26",
