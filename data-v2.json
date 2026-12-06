@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:51:32+00:00",
+  "generatedAt": "2026-12-06T16:11:41+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
   "totalRows": 480,
   "events": [
@@ -1721,7 +1721,7 @@
       "phase": "Milling",
       "startDate": "2026-12-01",
       "endDate": "2026-12-01",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "3002-25",
@@ -1741,7 +1741,7 @@
       "phase": "Paving",
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "FJ-0603-26",
