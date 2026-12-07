@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T17:41:05+00:00",
+  "generatedAt": "2026-12-07T17:51:12+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 480,
+  "totalRows": 478,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -844,16 +844,6 @@
       "status": "Complete"
     },
     {
-      "jobNumber": "4059-26",
-      "client": "Ferris Development",
-      "city": "Southborough",
-      "crew": "Hand",
-      "phase": "Hand",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "status": "Scheduled"
-    },
-    {
       "jobNumber": "4035-26",
       "client": "Alfred Taney PE",
       "city": "Salem",
@@ -1222,16 +1212,6 @@
       "startDate": "2026-08-27",
       "endDate": "2026-08-27",
       "status": "Complete"
-    },
-    {
-      "jobNumber": "4185-26",
-      "client": "Obayashi Corporation",
-      "city": "Manchester",
-      "crew": "Hand",
-      "phase": "Hand",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "status": "Scheduled"
     },
     {
       "jobNumber": "4173-26",
