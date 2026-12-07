@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T18:46:31+00:00",
+  "generatedAt": "2026-12-07T18:56:36+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 479,
+  "totalRows": 480,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1871,6 +1871,16 @@
       "phase": "Hand",
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4228-26",
+      "client": "BXP",
+      "city": "Waltham",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
       "status": "Scheduled"
     },
     {
