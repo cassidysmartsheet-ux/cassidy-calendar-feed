@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T18:16:21+00:00",
+  "generatedAt": "2026-12-07T18:26:25+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 478,
+  "totalRows": 479,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1862,6 +1862,16 @@
       "startDate": "2026-12-04",
       "endDate": "2026-12-04",
       "status": "Complete"
+    },
+    {
+      "jobNumber": "4538-26",
+      "client": "",
+      "city": "Tewksbury",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "status": "Scheduled"
     },
     {
       "jobNumber": "3194-25",
