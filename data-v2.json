@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:32:19+00:00",
+  "generatedAt": "2026-12-11T15:47:31+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 481,
+  "totalRows": 482,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1891,6 +1891,16 @@
       "phase": "Hand",
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4527-26",
+      "client": "KeyPoint Partners LLC",
+      "city": "Westwood",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
       "status": "Scheduled"
     },
     {
