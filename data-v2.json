@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T15:47:31+00:00",
+  "generatedAt": "2026-12-11T15:52:34+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 482,
+  "totalRows": 483,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1821,6 +1821,16 @@
       "phase": "Hand",
       "startDate": "2026-12-24",
       "endDate": "2026-12-25",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4528-26",
+      "client": "KeyPoint Partners LLC",
+      "city": "Quincy",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-28",
       "status": "Scheduled"
     },
     {
