@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T23:08:53+00:00",
+  "generatedAt": "2026-12-15T23:13:56+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 483,
+  "totalRows": 484,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1911,6 +1911,16 @@
       "phase": "Hand",
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4583-26",
+      "client": "JLL - 43 Foundry Road",
+      "city": "Waltham",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
       "status": "Scheduled"
     },
     {
