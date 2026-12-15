@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T23:34:03+00:00",
+  "generatedAt": "2026-12-15T23:39:06+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 484,
+  "totalRows": 485,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1849,8 +1849,8 @@
       "city": "Mashpee",
       "crew": "Hand",
       "phase": "Hand",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
       "status": "Scheduled"
     },
     {
@@ -1922,6 +1922,16 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4581-26",
+      "client": "Hub",
+      "city": "Burlington",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "status": "Complete"
     },
     {
       "jobNumber": "3194-25",
