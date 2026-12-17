@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T13:47:02+00:00",
+  "generatedAt": "2026-12-17T13:52:04+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 488,
+  "totalRows": 489,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1951,6 +1951,16 @@
       "phase": "Hand",
       "startDate": "2026-12-21",
       "endDate": "2026-12-21",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0624-26",
+      "client": "Medford Dpw",
+      "city": "Medford",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
       "status": "Scheduled"
     },
     {
