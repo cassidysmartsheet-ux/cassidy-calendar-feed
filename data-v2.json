@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T13:16:50+00:00",
+  "generatedAt": "2026-12-17T13:31:54+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 485,
+  "totalRows": 486,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1932,6 +1932,16 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-15",
       "status": "Complete"
+    },
+    {
+      "jobNumber": "FJ-0623-26",
+      "client": "Logan Airport",
+      "city": "Boston",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "status": "Scheduled"
     },
     {
       "jobNumber": "3194-25",
