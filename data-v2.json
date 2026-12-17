@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T14:12:10+00:00",
+  "generatedAt": "2026-12-17T14:17:12+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 489,
+  "totalRows": 490,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1961,6 +1961,16 @@
       "phase": "Hand",
       "startDate": "2026-12-23",
       "endDate": "2026-12-23",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "4576-26",
+      "client": "Western Earthworks LLC",
+      "city": "Walpole",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
       "status": "Scheduled"
     },
     {
