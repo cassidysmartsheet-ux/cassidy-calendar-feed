@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T16:18:17+00:00",
+  "generatedAt": "2026-12-17T16:28:22+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 490,
+  "totalRows": 491,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -4811,6 +4811,16 @@
       "phase": "Reclaim/Grading",
       "startDate": "2026-11-03",
       "endDate": "2026-11-03",
+      "status": "Complete"
+    },
+    {
+      "jobNumber": "4414-26",
+      "client": "Equity Industrial Partners Corp",
+      "city": "Billerica",
+      "crew": "Reclaim/Grading",
+      "phase": "Hand",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-20",
       "status": "Complete"
     },
     {
