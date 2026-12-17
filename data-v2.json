@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T13:36:57+00:00",
+  "generatedAt": "2026-12-17T13:47:02+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 486,
+  "totalRows": 488,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1252,6 +1252,16 @@
       "startDate": "2026-10-26",
       "endDate": "2026-10-28",
       "status": "Complete"
+    },
+    {
+      "jobNumber": "3840-26",
+      "client": "JLL - FRANKLIN",
+      "city": "Franklin",
+      "crew": "Hand",
+      "phase": "Paving",
+      "startDate": "2026-12-30",
+      "endDate": "2026-12-30",
+      "status": "Scheduled"
     },
     {
       "jobNumber": "3279-25",
@@ -4572,6 +4582,16 @@
       "startDate": "2027-01-01",
       "endDate": "2027-01-01",
       "status": "Scheduled"
+    },
+    {
+      "jobNumber": "3840-26",
+      "client": "JLL - FRANKLIN",
+      "city": "Franklin",
+      "crew": "Reclaim/Grading",
+      "phase": "Pulverizing",
+      "startDate": "2026-10-21",
+      "endDate": "2026-10-23",
+      "status": "Complete"
     },
     {
       "jobNumber": "3840-26",
