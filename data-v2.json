@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T19:18:14+00:00",
+  "generatedAt": "2026-12-18T19:23:18+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 491,
+  "totalRows": 492,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1649,8 +1649,8 @@
       "city": "N Attleboro",
       "crew": "Hand",
       "phase": "Hand",
-      "startDate": "2026-11-03",
-      "endDate": "2026-11-03",
+      "startDate": "2026-12-31",
+      "endDate": "2026-12-31",
       "status": "Scheduled"
     },
     {
@@ -4912,6 +4912,16 @@
       "startDate": "2026-11-02",
       "endDate": "2026-11-04",
       "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0626-26",
+      "client": "Ej Power",
+      "city": "Manchester",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "status": ""
     }
   ]
 }
