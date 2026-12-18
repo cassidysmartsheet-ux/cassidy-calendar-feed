@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:02:41+00:00",
+  "generatedAt": "2026-12-18T18:22:47+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
   "totalRows": 491,
   "events": [
@@ -1711,7 +1711,7 @@
       "phase": "Hand",
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "4455-26",
@@ -1761,7 +1761,7 @@
       "phase": "Hand",
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "4511-26",
@@ -1871,7 +1871,7 @@
       "phase": "Hand",
       "startDate": "2026-12-17",
       "endDate": "2026-12-17",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "FJ-0615-26",
@@ -1921,7 +1921,7 @@
       "phase": "Hand",
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
-      "status": "Scheduled"
+      "status": "Complete"
     },
     {
       "jobNumber": "4527-26",
