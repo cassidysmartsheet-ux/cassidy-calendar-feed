@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:13:41+00:00",
+  "generatedAt": "2026-12-18T20:23:47+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
   "totalRows": 493,
   "events": [
@@ -2000,7 +2000,7 @@
       "crew": "Hand",
       "phase": "Hand",
       "startDate": "2027-01-04",
-      "endDate": "2027-01-04",
+      "endDate": "2027-01-05",
       "status": "Scheduled"
     },
     {
