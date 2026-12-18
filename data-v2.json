@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T19:23:18+00:00",
+  "generatedAt": "2026-12-18T19:28:21+00:00",
   "source": "Smartsheet Operations Calendar Report (id 3854855551537028)",
-  "totalRows": 492,
+  "totalRows": 493,
   "events": [
     {
       "jobNumber": "RO-001",
@@ -1991,6 +1991,26 @@
       "phase": "Hand",
       "startDate": "2026-12-29",
       "endDate": "2026-12-29",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0626-26",
+      "client": "Ej Power",
+      "city": "Manchester",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "status": "Scheduled"
+    },
+    {
+      "jobNumber": "FJ-0627-26",
+      "client": "Cassidy Corp",
+      "city": "Haverhill",
+      "crew": "Hand",
+      "phase": "Hand",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
       "status": "Scheduled"
     },
     {
@@ -4912,16 +4932,6 @@
       "startDate": "2026-11-02",
       "endDate": "2026-11-04",
       "status": "Scheduled"
-    },
-    {
-      "jobNumber": "FJ-0626-26",
-      "client": "Ej Power",
-      "city": "Manchester",
-      "crew": "Hand",
-      "phase": "Hand",
-      "startDate": "2027-01-04",
-      "endDate": "2027-01-04",
-      "status": ""
     }
   ]
 }
